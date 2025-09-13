@@ -1,0 +1,6 @@
+requests
+pillow
+beautifulsoup4
+
+
+pip install -r requirements.txt
